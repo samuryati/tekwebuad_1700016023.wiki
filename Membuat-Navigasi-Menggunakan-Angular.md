@@ -99,6 +99,23 @@ dengan perintah
 	- untuk mengatur url halaman yang dituju menggunakan routing module
 	- class AppRoutingModule harus dimasukkan ke dalam module sehingga router bisa mengatir halaman untuk dimasukkan kedalam router-outlet pada html utama
 
+
+![Screenshot (196)](https://user-images.githubusercontent.com/61130829/78029874-76436c80-738b-11ea-9dbd-a131d15bc93b.png)
+![Screenshot (197)](https://user-images.githubusercontent.com/61130829/78029908-822f2e80-738b-11ea-943b-b918169fb928.png)
+![Screenshot (198)](https://user-images.githubusercontent.com/61130829/78029935-8bb89680-738b-11ea-9dc9-a0fc4f686fb2.png)
+![Screenshot (199)](https://user-images.githubusercontent.com/61130829/78030005-a68b0b00-738b-11ea-9528-bb8fabdbd323.png)
+![Screenshot (200)](https://user-images.githubusercontent.com/61130829/78030041-b3a7fa00-738b-11ea-9db2-f319e884b4de.png)
+![Screenshot (201)](https://user-images.githubusercontent.com/61130829/78030080-c15d7f80-738b-11ea-8ce9-9eb2d60a89d7.png)
+![Screenshot (203)](https://user-images.githubusercontent.com/61130829/78030109-ca4e5100-738b-11ea-953c-e5cbd487888b.png)
+![Screenshot (205)](https://user-images.githubusercontent.com/61130829/78030134-d4704f80-738b-11ea-9881-580b26962a9c.png)
+![Screenshot (206)](https://user-images.githubusercontent.com/61130829/78030160-dd612100-738b-11ea-9007-963656d512fe.png)
+![Screenshot (207)](https://user-images.githubusercontent.com/61130829/78030196-e8b44c80-738b-11ea-9ee7-86315452dff2.png)
+![Screenshot (209)](https://user-images.githubusercontent.com/61130829/78030244-f8cc2c00-738b-11ea-8e70-0831f876601e.png)
+![Screenshot (234)](https://user-images.githubusercontent.com/61130829/78030314-1600fa80-738c-11ea-844f-fb6c4e239e2a.png)
+![Screenshot (235)](https://user-images.githubusercontent.com/61130829/78030333-1ef1cc00-738c-11ea-83ce-42753ac94c44.png)
+![Screenshot (236)](https://user-images.githubusercontent.com/61130829/78030361-27e29d80-738c-11ea-86e1-a683b74ce409.png)
+
+
 	
 
 
