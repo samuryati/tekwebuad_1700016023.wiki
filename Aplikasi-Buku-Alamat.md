@@ -402,6 +402,12 @@ Hasil Tangkapan Layar
 ![8](https://user-images.githubusercontent.com/61130829/80221636-c7cfd600-866f-11ea-8a95-e8e977e2c4dd.PNG)
 
 
+Pengalaman selama membuat Buku Alamat
+1. susah memecahkan saat ada yang error dan sampai mendekati batas pengumpulan error dari Membuat Card Daftar Alamat sampai Dialog Detail Alamat, selebih dari itu belum dikerjakan semua kendalanya saya belum terlalu memahami materinya, kuota internet yang susah didapat dan jaringan yang lelet
+2. Saya jadi lebih paham cara menggunakan github seperti mengupload gambar pada wiki dan memasukkan project ke dalam github (push)
+
+
+
 
 
 
